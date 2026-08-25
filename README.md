@@ -119,14 +119,14 @@ flowchart LR
 
 ## Technology choices
 
-- **Next.js 16 and React 19** â€” one full-stack product surface with server and client boundaries
-- **TypeScript** â€” shared domain contracts across rules, APIs, and UI
-- **Tailwind CSS 4** â€” responsive styling without a component framework dependency
-- **Zod** â€” runtime validation for API input, persisted state, and AI output
-- **OpenAI JavaScript SDK** â€” optional structured recommendation provider
-- **Vitest** â€” unit, contract, regression, and workflow tests
-- **File-backed JSON state** â€” simple Docker-free persistence for a single-user demo
-- **Browser local storage** â€” resilience fallback when server persistence is unavailable
+- **Next.js 16 and React 19** — one full-stack product surface with server and client boundaries
+- **TypeScript** — shared domain contracts across rules, APIs, and UI
+- **Tailwind CSS 4** — responsive styling without a component framework dependency
+- **Zod** — runtime validation for API input, persisted state, and AI output
+- **OpenAI JavaScript SDK** — optional structured recommendation provider
+- **Vitest** — unit, contract, regression, and workflow tests
+- **File-backed JSON state** — simple Docker-free persistence for a single-user demo
+- **Browser local storage** — resilience fallback when server persistence is unavailable
 
 ## Important implementation decisions
 
@@ -152,14 +152,14 @@ The local and OpenAI providers return the same validated contract. The rest of t
 
 ## API routes
 
-- `GET /api/events` â€” normalized events and readiness results
-- `GET /api/sources` â€” approved retrieval corpus
-- `POST /api/recommendations` â€” structured grounded recommendations
-- `GET|PUT|DELETE /api/review-state` â€” workflow persistence and reset
-- `GET|POST /api/integrations/ticketing` â€” mock incremental ticketing sync
-- `GET|POST /api/evaluations` â€” evaluation history and release-gate execution
-- `GET /api/briefing` â€” client-safe opportunity summary
-- `GET /api/health` â€” provider, prompt version, event count, and corpus status
+- `GET /api/events` — normalized events and readiness results
+- `GET /api/sources` — approved retrieval corpus
+- `POST /api/recommendations` — structured grounded recommendations
+- `GET|PUT|DELETE /api/review-state` — workflow persistence and reset
+- `GET|POST /api/integrations/ticketing` — mock incremental ticketing sync
+- `GET|POST /api/evaluations` — evaluation history and release-gate execution
+- `GET /api/briefing` — client-safe opportunity summary
+- `GET /api/health` — provider, prompt version, event count, and corpus status
 
 ## Test coverage
 
@@ -174,7 +174,7 @@ The suite covers:
 - Review and integration state contracts
 - Event source provenance
 - Briefing aggregation
-- Generate â†’ approve â†’ publish â†’ briefing workflow
+- Generate → approve → publish → briefing workflow
 - AI evaluation fixtures and release gate
 
 ## Production evolution
@@ -214,5 +214,4 @@ Use the **Guided demo** button in the lower-right corner. It walks through:
 8. Architecture and tradeoffs
 
 The hero event can be opened directly at `/?event=midnight-echoes`.
-
 

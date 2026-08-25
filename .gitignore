@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env*
+!.env.example
+work/
+data/*.db
+data/review-state.json
+data/integration-state.json
+data/evaluation-history.json
+npm-debug.log*
+
+# Local AI coding-tool instructions
+AGENTS.md
+CLAUDE.md
